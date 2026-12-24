@@ -1,7 +1,7 @@
 """Shared configuration defaults for DGT data sources."""
 
-DGT_INCIDENTS_URL = "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v36.xml"
-DGT_CAMERAS_URL = "https://nap.dgt.es/datex2/v3/dgt/DevicePublication/camaras_datex2_v36.xml"
+DGT_INCIDENTS_URL = "https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml"
+DGT_CAMERAS_URL = "https://nap.dgt.es/datex2/v3/dgt/DevicePublication/camaras_datex2_v37.xml"
 
 HTTP_TIMEOUT_SECONDS = 15
 INCIDENT_CACHE_SECONDS = 120
